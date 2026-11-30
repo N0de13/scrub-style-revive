@@ -35,3 +35,7 @@
 - [x] Replace the homepage with the transfer notice and funny moving-day image, keeping the original homepage available for restoration.
 - [x] Verify the notice and image on desktop and mobile without signup interruptions.
 
+# Homepage-only access
+- [x] Redirect every non-homepage route to the transfer homepage and remove all signup popup mounts.
+- [x] Test and verify direct access to other pages redirects to the homepage.
+
