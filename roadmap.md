@@ -31,3 +31,7 @@
 # Attribution removal
 - [x] Remove "Managed By The Real Social" from the site footer and verify it is gone.
 
+# Temporary transfer homepage
+- [x] Replace the homepage with the transfer notice and funny moving-day image, keeping the original homepage available for restoration.
+- [x] Verify the notice and image on desktop and mobile without signup interruptions.
+

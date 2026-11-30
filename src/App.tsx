@@ -6,7 +6,7 @@ import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { BrowserRouter, Routes, Route, useLocation, Navigate } from "react-router-dom";
 import { trackPageView } from "./lib/analytics";
 
-import Index from "./pages/Index";
+import DomainTransfer from "./pages/DomainTransfer";
 import About from "./pages/About";
 import Embroidery from "./pages/Embroidery";
 import Groups from "./pages/Groups";
@@ -21,6 +21,11 @@ import SmithWarrenBadges from "./pages/SmithWarrenBadges";
 import NewCustomerDiscount from "./pages/NewCustomerDiscount";
 
 const queryClient = new QueryClient();
+
+function SitePopups() {
+  const location = useLocation();
+  return location.pathname === "/" ? null : <SmsPopup />;
+}
 
 function AnalyticsTracker() {
   const location = useLocation();
@@ -40,9 +45,9 @@ const App = () => (
       <BrowserRouter>
         <AnalyticsTracker />
         <ScrollToTop />
-        <SmsPopup />
+        <SitePopups />
         <Routes>
-          <Route path="/" element={<Index />} />
+          <Route path="/" element={<DomainTransfer />} />
           <Route path="/about" element={<About />} />
           <Route path="/embroidery" element={<Embroidery />} />
           <Route path="/groups" element={<Groups />} />
